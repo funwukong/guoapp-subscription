@@ -1,0 +1,50 @@
+{
+ "name": "guoapp 自动发现（已过滤成人）",
+ "modules": [
+  {
+   "id": "ikanbot",
+   "name": "爱看机器人",
+   "version": "",
+   "description": "",
+   "repo": "guoapp-modules/ikanbot",
+   "adult": false,
+   "manifest": "https://raw.githubusercontent.com/guoapp-modules/ikanbot/main/manifest.json"
+  },
+  {
+   "id": "sorani",
+   "name": "青空",
+   "version": "",
+   "description": "",
+   "repo": "guoapp-modules/sorani",
+   "adult": false,
+   "manifest": "https://raw.githubusercontent.com/guoapp-modules/sorani/main/manifest.json"
+  },
+  {
+   "id": "hanxiaoquan",
+   "name": "韩小圈",
+   "version": "",
+   "description": "",
+   "repo": "guoapp-modules/hanxiaoquan",
+   "adult": false,
+   "manifest": "https://raw.githubusercontent.com/guoapp-modules/hanxiaoquan/main/manifest.json"
+  },
+  {
+   "id": "taiquan",
+   "name": "泰圈",
+   "version": "",
+   "description": "",
+   "repo": "guoapp-modules/taiquan",
+   "adult": false,
+   "manifest": "https://raw.githubusercontent.com/guoapp-modules/taiquan/main/manifest.json"
+  },
+  {
+   "id": "guipian",
+   "name": "鬼片",
+   "version": "",
+   "description": "",
+   "repo": "guoapp-modules/guipian",
+   "adult": false,
+   "manifest": "https://raw.githubusercontent.com/guoapp-modules/guipian/main/manifest.json"
+  }
+ ]
+}
