@@ -2,10 +2,28 @@
  "name": "guoapp 自动发现（已过滤成人）",
  "modules": [
   {
+   "id": "guipian",
+   "name": "鬼片",
+   "version": "1.0.1",
+   "description": "鬼片 · 电视剧 · 动漫",
+   "repo": "guoapp-modules/guipian",
+   "adult": false,
+   "manifest": "https://raw.githubusercontent.com/guoapp-modules/guipian/main/manifest.json"
+  },
+  {
+   "id": "hanxiaoquan",
+   "name": "韩小圈",
+   "version": "1.0.1",
+   "description": "韩剧 · 韩国电影 · 综艺动漫",
+   "repo": "guoapp-modules/hanxiaoquan",
+   "adult": false,
+   "manifest": "https://raw.githubusercontent.com/guoapp-modules/hanxiaoquan/main/manifest.json"
+  },
+  {
    "id": "ikanbot",
    "name": "爱看机器人",
-   "version": "",
-   "description": "",
+   "version": "1.0.5",
+   "description": "爱看机器人（ikanbot）——全网聚合搜索式影视源，多线路可切换",
    "repo": "guoapp-modules/ikanbot",
    "adult": false,
    "manifest": "https://raw.githubusercontent.com/guoapp-modules/ikanbot/main/manifest.json"
@@ -13,38 +31,20 @@
   {
    "id": "sorani",
    "name": "青空",
-   "version": "",
-   "description": "",
+   "version": "1.0.2",
+   "description": "番剧 · 剧场动画 · 特摄",
    "repo": "guoapp-modules/sorani",
    "adult": false,
    "manifest": "https://raw.githubusercontent.com/guoapp-modules/sorani/main/manifest.json"
   },
   {
-   "id": "hanxiaoquan",
-   "name": "韩小圈",
-   "version": "",
-   "description": "",
-   "repo": "guoapp-modules/hanxiaoquan",
-   "adult": false,
-   "manifest": "https://raw.githubusercontent.com/guoapp-modules/hanxiaoquan/main/manifest.json"
-  },
-  {
    "id": "taiquan",
    "name": "泰圈",
-   "version": "",
-   "description": "",
+   "version": "1.0.0",
+   "description": "泰剧 · 泰影 · 华语 · 短剧",
    "repo": "guoapp-modules/taiquan",
    "adult": false,
    "manifest": "https://raw.githubusercontent.com/guoapp-modules/taiquan/main/manifest.json"
-  },
-  {
-   "id": "guipian",
-   "name": "鬼片",
-   "version": "",
-   "description": "",
-   "repo": "guoapp-modules/guipian",
-   "adult": false,
-   "manifest": "https://raw.githubusercontent.com/guoapp-modules/guipian/main/manifest.json"
   }
  ]
 }
