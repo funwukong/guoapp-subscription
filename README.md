@@ -22,4 +22,9 @@ GitHub 自动搜索 guoapp 模块 → 过滤成人 → 形成订阅 → 导入 f
 5. 安全：只生成目录不自动安装（沿用现有勾选安装+权限确认）；sha256 有则保留校验。
 
 ## 原型
-discover.py：搜索→过滤→生成 subscription.json。离线自测含成人过滤用例。
+discover.py：搜索→读 manifest 过滤成人→生成 subscription.json。离线自测含成人过滤用例（`python3 discover.py --selftest`）。
+
+## 每日自动更新
+GitHub Actions `.github/workflows/daily.yml` 每日 03:17 UTC（北京时间 11:17）自动运行 discover.py，有变化时提交 subscription.json；也可在 Actions 页手动触发（workflow_dispatch）。搜索结果为空时脚本报错退出，不覆盖旧清单。
+
+订阅 URL：https://raw.githubusercontent.com/funwukong/guoapp-subscription/main/subscription.json
